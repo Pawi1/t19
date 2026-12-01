@@ -68,10 +68,6 @@ button {
   color: darkgreen;
 }
 
-.Graph .MafsView {
-  --mafs-bg: white;
-  --mafs-fg: black;
-  --mafs-line-color: #ddd;
-  --mafs-origin-color: black;
+.Graph img {
   border: 1px solid #ccc;
 }
