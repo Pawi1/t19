@@ -1,0 +1,8 @@
+Jabłko
+3,50
+Banan
+4,20
+Pomarańcza
+5,10
+Gruszka
+6,00
