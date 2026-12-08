@@ -3,7 +3,7 @@ import './App.css';
 
 const PLACES = {
   Bydgoszcz: { transport: 50, photo: 'bydgoszcz.png' },
-  Gdansk: { transport: 80, photo: 'gdansk.png' },
+  Gdańsk: { transport: 80, photo: 'gdansk.png' },
   Malbork: { transport: 60, photo: 'malbork.png' },
 };
 const BREAKFAST = 60;
@@ -18,9 +18,9 @@ const INITIAL = {
   email: '',
 };
 
-function mealPrice(kind){
-  if (kind === 'sniadania') return BREAKFAST;
-  if (kind === 'pelne') return DINNER + 2 * BREAKFAST;
+function mealPrice(kind) {
+  if (kind === 'śniadania') return BREAKFAST;
+  if (kind === 'pełne') return DINNER + 2 * BREAKFAST;
   return 0;
 }
 
@@ -51,17 +51,17 @@ export default function App() {
       notes: form.notes,
     });
     alert(
-      'Dziekujemy za zlozenie zamowienia, wszystkie informacje zostaly wyslane na adres: ' +
+      'Dziękujemy za złożenie zamówienia, wszystkie informacje zostały wysłane na adres: ' +
         form.email
     );
   };
 
-  const meals = ['wlasne', 'sniadania', 'pelne'];
+  const meals = ['własne', 'śniadania', 'pełne'];
 
   return (
     <div className="App">
-      <h1>Zapraszamy na wycieczke Twoich marzen</h1>
-      <h2 className="orange">Prosze podac dane:</h2>
+      <h1>Zapraszamy na wycieczkę Twoich marzeń</h1>
+      <h2 className="orange">Proszę podać dane:</h2>
 
       <img
         className="photo"
@@ -71,7 +71,7 @@ export default function App() {
 
       <form onSubmit={handleSubmit}>
         <p>
-          miejsce prosze wybrac z listy:
+          miejsce proszę wybrać z listy:
           <select name="place" value={form.place} onChange={handleChange}>
             <option value="">---</option>
             {Object.keys(PLACES).map((p) => (
@@ -83,16 +83,16 @@ export default function App() {
         </p>
 
         <p>
-          ilość osob:
+          ilość osób:
           <input name="peopleCount" type="number" value={form.peopleCount} onChange={handleChange} />
         </p>
 
         <p>
-          prosze zaznaczyc w przypadku własnego transportu:
+          proszę zaznaczyć w przypadku własnego transportu:
           <input name="ownTransport" type="checkbox" checked={form.ownTransport} onChange={handleChange} />
         </p>
 
-        <p>prosze zaznaczyc sposob wyzywienia:</p>
+        <p>proszę zaznaczyć sposób wyżywienia:</p>
         <ul>
           {meals.map((m) => (
             <li key={m}>
@@ -112,7 +112,7 @@ export default function App() {
         <textarea name="notes" value={form.notes} onChange={handleChange} />
 
         <p>
-          adres do wyslania oferty:
+          adres do wysłania oferty:
           <input name="email" type="text" value={form.email} onChange={handleChange} />
         </p>
 
@@ -123,16 +123,16 @@ export default function App() {
 
       <ol className="summary">
         <li>miejscowość: {form.place || 'jeszcze nie wybrane'}</li>
-        <li>ilość osob: {form.peopleCount || 'brak danych'}</li>
-        <li>dojazd: {form.ownTransport ? 'wlasny' : 'organizator'}</li>
+        <li>ilość osób: {form.peopleCount || 'brak danych'}</li>
+        <li>dojazd: {form.ownTransport ? 'własny' : 'organizator'}</li>
         <li>wyżywienie: {form.meal || 'jeszcze nie wybrane'}</li>
-        <li>uwagi: {form.notes || 'nie ma uwag'}</li>
+        <li>uwagi: {form.notes || 'brak uwag'}</li>
         <li>
-          adres e-mail: {form.email || 'adres nie zostal podany'}
+          adres e-mail: {form.email || 'adres nie został podany'}
           {invalidEmail && <div className="error">błędny adres e-mail</div>}
         </li>
         <li>
-          aktualna wartosc wycieczki: {total ?? 'brak danych do obliczenia'}
+          aktualna wartość wycieczki: {total ?? 'brak danych do obliczenia'}
         </li>
       </ol>
     </div>
