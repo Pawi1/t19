@@ -1,0 +1,47 @@
+body { margin: 0; }
+.App {
+  min-height: 100vh;
+  padding: 20px 0 40px;
+  background: #e3d9a1;
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.App h1 {
+  margin: 0 0 50px;
+  font: italic bold 28px 'Courier New', monospace;
+  color: #8b1a1a;
+}
+.orange { color: #d9762b; font-size: 26px; margin: 0 0 25px; }
+.purple { color: #8a2be2; font-size: 28px; margin: 20px 0 10px; }
+.photo {
+  display: block;
+  margin: 0 auto 20px;
+  width: 280px;
+  height: 140px;
+  object-fit: cover;
+  border: 2px solid #c0705a;
+  border-radius: 50%;
+}
+.App p {
+  margin: 14px 0;
+  font-style: italic;
+  font-weight: bold;
+  color: #8b1a1a;
+}
+.App ul { margin: 0 auto; padding-left: 0; width: 60%; font-style: italic; font-weight: bold; color: #8b1a1a; }
+textarea { width: 90px; height: 20px; }
+button {
+  margin-top: 12px;
+  background: cyan;
+  border: 1px solid #000;
+  font-size: 12px;
+}
+.summary {
+  width: 60%;
+  margin: 25px auto 0;
+  padding-left: 0;
+  font-size: 12px;
+  font-weight: bold;
+  color: #333;
+}
+.error { color: red; }
