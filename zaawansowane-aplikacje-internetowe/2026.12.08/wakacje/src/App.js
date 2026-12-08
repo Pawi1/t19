@@ -18,7 +18,7 @@ const INITIAL = {
   email: '',
 };
 
-function mealPrice(kind) 
+function mealPrice(kind){
   if (kind === 'sniadania') return BREAKFAST;
   if (kind === 'pelne') return DINNER + 2 * BREAKFAST;
   return 0;
